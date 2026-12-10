@@ -1,0 +1,11 @@
+{
+  "name": "ROYALX \u2014 Private Media Vault",
+  "short_name": "ROYALX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090514",
+  "theme_color": "#190d35",
+  "description": "ROYALX: a private, local-first profile and media vault with royal glassmorphism."
+}
