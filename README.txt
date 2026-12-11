@@ -1,78 +1,33 @@
-ROYALX FEATURE ADD-ON PACK
-Version: 1.0.0-addon
-Scope: Graphics Studio + Smart Captions & Translator only
-Storage: browser-local (localStorage); no cloud sync and no video downloads
+ROYALX v1.1.0 — DECORATIVE GRAPHICS STUDIO
 
-WHAT IS INCLUDED
-1) graphics-studio/graphics-studio.css
-2) graphics-studio/graphics-studio.js
-   - Adds a Graphics Studio card to Home > Quick Access.
-   - Adjustments: device image selection, direct image URL, preview, opacity,
-     width/height, rotation, brightness, contrast, saturation, blur, glow,
-     glow color, shadow, reset and save.
-   - Drag & Drop: app-page selector, still/fixed or moving/page-attached layer,
-     layer ordering, preview, size and local save.
-   - Local image files are resized for practical browser storage and saved as
-     data URLs in this browser's localStorage. Large images may still hit the
-     browser's storage quota. Keep original images separately.
+This is the official ROYALX starting baseline, built from the available NEXVAULT 13.0.2 local-only source ZIP.
 
-3) smart-captions/smart-captions.css
-4) smart-captions/smart-captions.js
-   - Adds caption controls to the app's two native video-player dialogs.
-   - Loads local .VTT/.SRT subtitle files into supported HTML video elements.
-   - Uses browser SpeechRecognition where available and permitted.
-   - Supports saved language, subtitle size/color/background/position and delay.
-   - Optional translation endpoint field; no API key or third-party service is
-     bundled. The endpoint must accept POST JSON {q, source, target, format}
-     and return JSON with translatedText (or translation/text).
+IDENTITY
+- App name: ROYALX
+- Version: 1.1.0
+- Storage: local-only; no cloud sync/Firebase
+- Repository intended: ROYALX (separate from the NEXVAULT repository)
 
-INSTALL / CONNECT TO THE EXISTING ROYALX APP
-A ZIP upload to GitHub does not run its contents. Extract the two folders into
- the root of your existing ROYALX repository so paths look like:
-   /graphics-studio/graphics-studio.css
-   /graphics-studio/graphics-studio.js
-   /smart-captions/smart-captions.css
-   /smart-captions/smart-captions.js
-
-Then make ONLY these two integration edits in index.html:
-
-A) Inside <head>, add:
-<link rel="stylesheet" href="./graphics-studio/graphics-studio.css">
-<link rel="stylesheet" href="./smart-captions/smart-captions.css">
-
-B) Immediately after the existing app.js script tag, add:
-<script src="./graphics-studio/graphics-studio.js"></script>
-<script src="./smart-captions/smart-captions.js"></script>
-
-Do not replace index.html, app.js, styles.css, manifest.json, sw.js, or any
-existing data. Increment the service-worker cache/version in the existing app
-only if its current caching strategy requires it; do not overwrite its cache
-logic blindly. After deploying, reload once online so the new files are fetched.
+INCLUDED FOUNDATION
+- Rebranded ROYALX interface and PWA identity.
+- Purple liquid-glass visual theme.
+- Five-item bottom navigation: Home, Profiles, Library, Ranking, More.
+- More menu routes to Royal Queen & Awards, Online Video Library, Video Search, Games Arcade, and Settings & Customization.
+- Existing NEXVAULT 13.0.2 features and local data schema retained where possible. Internal storage/database keys are intentionally preserved for compatibility.
 
 IMPORTANT LIMITATIONS
-- This is a feature-only add-on bundle, not a replacement app ZIP and not yet
-  integrated into your live GitHub repository.
-- Graphics placement is rendered as a decorative image layer on supported app
-  page DOM. It cannot overlay browser chrome, DRM surfaces, or protected/cross-
-  origin embedded content. Still Image uses fixed viewport positioning;
-  Moving Image is attached to the selected page element.
-- Browser localStorage is device/browser/origin-specific. It does not sync to a
-  second phone and can be cleared by browser data cleanup. Do not use private
-  browsing for persistent saves.
-- Smart captions cannot universally read audio from arbitrary external-site
-  players, iframes, DRM/protected media, or cross-origin embeds. It does not
-  bypass DRM, capture hidden streams, or download video files.
-- Browser SpeechRecognition availability and supported languages vary; it is
-  commonly online rather than offline. Offline recognition/translation needs
-  separately installed models and an app runtime that supports them; no such
-  models are bundled here.
-- Existing subtitle translation requires an endpoint you control or are
-  authorized to use. The endpoint's CORS and request schema must permit this
-  browser call. Hinglish transliteration is not automatically guaranteed.
-- Google Images search opens externally; this add-on does not scrape results.
-  Only use images you own or have permission to use.
+- This is the starting foundation, not the complete final ROYALX specification.
+- Added a local-only Decorative Graphics Studio with Adjustments and Drag & Drop workspaces, image preview/effects, section/page targeting, full-screen placement preview, layer steps, Still Image and Moving with Section modes.
+- The approved decorative Lady 01/02/03 image assets are not included in this baseline ZIP.
+- Personal browser data (PIN, uploaded profile photos, videos, rankings, URLs, and settings) is not bundled. Export/import compatible settings backup where available; IndexedDB video blobs are not included in JSON backup.
+- Online Video Library stores source URLs and metadata; it does not download or upload remote video files.
+- Static checks are not a substitute for testing on the target Android browser.
 
-TESTING
-JavaScript syntax checked with Node.js. ZIP integrity checked after packaging.
-This bundle has not been tested inside your deployed ROYALX site or on your
-Android browser yet. Test on a backup branch first and retain your v1.0.0 ZIP.
+GITHUB PAGES
+1. Extract this ZIP.
+2. Upload the files and folders inside it to the root of the separate public GitHub repository named ROYALX.
+3. Commit to main.
+4. In Settings > Pages choose Deploy from a branch, branch main, folder /(root), then Save.
+5. The expected live URL format is https://YOUR-USERNAME.github.io/ROYALX/.
+
+ROYALX v1.0.0 remains the official project starting point; v1.1.0 adds the Decorative Graphics Studio. Future changes should preserve existing working features and user data unless explicitly requested.
