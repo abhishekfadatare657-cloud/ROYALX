@@ -1,3 +1,7 @@
+ROYALX v1.1.3 — LOCAL-ONLY APP
+
+This build adds easier free image dragging in the Decorative Graphics Studio, a Minimize control for full-screen preview, and double-tap/double-click placement saving. Existing placement controls and local storage keys are retained.
+
 ROYALX v1.0.0 — LOCAL-ONLY FOUNDATION
 
 This is the official ROYALX starting baseline, built from the available NEXVAULT 13.0.2 local-only source ZIP.
