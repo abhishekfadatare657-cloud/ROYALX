@@ -1,36 +1,78 @@
-ROYALX v1.0.0 — LOCAL-ONLY STARTER BUILD
+ROYALX FEATURE ADD-ON PACK
+Version: 1.0.0-addon
+Scope: Graphics Studio + Smart Captions & Translator only
+Storage: browser-local (localStorage); no cloud sync and no video downloads
 
-This ZIP is a fresh ROYALX-branded build based on the latest NEXVAULT source ZIP available in the Library (NEXVAULT 13.0.2 Local-only Profile Image Fix). It retains the source app's existing feature modules, page IDs, app data schema and IndexedDB database names. It adds the ROYALX identity, purple liquid-glass styling, and five-item bottom navigation with the remaining sections under More.
+WHAT IS INCLUDED
+1) graphics-studio/graphics-studio.css
+2) graphics-studio/graphics-studio.js
+   - Adds a Graphics Studio card to Home > Quick Access.
+   - Adjustments: device image selection, direct image URL, preview, opacity,
+     width/height, rotation, brightness, contrast, saturation, blur, glow,
+     glow color, shadow, reset and save.
+   - Drag & Drop: app-page selector, still/fixed or moving/page-attached layer,
+     layer ordering, preview, size and local save.
+   - Local image files are resized for practical browser storage and saved as
+     data URLs in this browser's localStorage. Large images may still hit the
+     browser's storage quota. Keep original images separately.
 
-FEATURES RETAINED FROM THE AVAILABLE SOURCE
-- Battery lock and five-tap PIN reveal.
-- Profiles, profile photo upload/paste, profile image IndexedDB.
-- Media Library and local video IndexedDB.
-- Games Arcade / Queen's Guess.
-- Royal Queen and six Royal Awards.
-- Royal Ranking, periods, podium, points, journal, undo/reset/export.
-- Video Search shortcuts.
-- Online Video Library, source-hosted playback attempts and locally saved URL metadata. No online video files are downloaded or uploaded.
-- Settings, appearance customization, backup/import and updater.
-- Offline PWA/service worker.
+3) smart-captions/smart-captions.css
+4) smart-captions/smart-captions.js
+   - Adds caption controls to the app's two native video-player dialogs.
+   - Loads local .VTT/.SRT subtitle files into supported HTML video elements.
+   - Uses browser SpeechRecognition where available and permitted.
+   - Supports saved language, subtitle size/color/background/position and delay.
+   - Optional translation endpoint field; no API key or third-party service is
+     bundled. The endpoint must accept POST JSON {q, source, target, format}
+     and return JSON with translatedText (or translation/text).
 
-IMPORTANT SCOPE LIMITS
-This is ROYALX v1 built from the latest source ZIP currently available in the Library, not from the missing v13.1.0 Glassmorphism Customizer package. Therefore it does not yet include the later Visual Customization Studio image-layer system (unlimited bars, exact-section drag placement, full-screen editor, per-layer opacity/size, Move Forward/Backward), nor the three separately approved Lady background images; those exact assets were not present in the source ZIP. These must be integrated in a later verified build rather than falsely claimed as included.
+INSTALL / CONNECT TO THE EXISTING ROYALX APP
+A ZIP upload to GitHub does not run its contents. Extract the two folders into
+ the root of your existing ROYALX repository so paths look like:
+   /graphics-studio/graphics-studio.css
+   /graphics-studio/graphics-studio.js
+   /smart-captions/smart-captions.css
+   /smart-captions/smart-captions.js
 
-PERSONAL DATA
-The ZIP contains application code and bundled assets, not private browser data. Profile records, uploaded images, local videos, PIN, rankings and settings remain in browser storage and are not embedded in this ZIP. A new GitHub Pages origin has separate browser storage. Export a backup from the old app before migration and import it into ROYALX where compatible. IndexedDB video blobs are not part of the JSON settings backup and may need separate handling. Never commit private backups or private media to a public repository.
+Then make ONLY these two integration edits in index.html:
 
-LOCAL-ONLY / PRIVACY
-No Firebase or cloud sync is included. App metadata and local media remain on-device. Online Video Library stores only source URLs and metadata; it does not download or upload the remote video. Sites may block iframe playback or require unsupported login/DRM; ROYALX does not bypass such restrictions.
+A) Inside <head>, add:
+<link rel="stylesheet" href="./graphics-studio/graphics-studio.css">
+<link rel="stylesheet" href="./smart-captions/smart-captions.css">
 
-DEPLOY
-1. Create a separate GitHub repository named ROYALX.
-2. Extract this ZIP and upload the contents inside it to the repository root.
-3. Enable GitHub Pages from main / root.
-4. Open the deployed site and verify on the target Android browser.
-5. Keep the old NEXVAULT site untouched until you have verified ROYALX and imported any compatible backup.
+B) Immediately after the existing app.js script tag, add:
+<script src="./graphics-studio/graphics-studio.js"></script>
+<script src="./smart-captions/smart-captions.js"></script>
 
-This is a browser PWA, not an Android APK. Static checks are not a substitute for live Android device testing.
+Do not replace index.html, app.js, styles.css, manifest.json, sw.js, or any
+existing data. Increment the service-worker cache/version in the existing app
+only if its current caching strategy requires it; do not overwrite its cache
+logic blindly. After deploying, reload once online so the new files are fetched.
 
+IMPORTANT LIMITATIONS
+- This is a feature-only add-on bundle, not a replacement app ZIP and not yet
+  integrated into your live GitHub repository.
+- Graphics placement is rendered as a decorative image layer on supported app
+  page DOM. It cannot overlay browser chrome, DRM surfaces, or protected/cross-
+  origin embedded content. Still Image uses fixed viewport positioning;
+  Moving Image is attached to the selected page element.
+- Browser localStorage is device/browser/origin-specific. It does not sync to a
+  second phone and can be cleared by browser data cleanup. Do not use private
+  browsing for persistent saves.
+- Smart captions cannot universally read audio from arbitrary external-site
+  players, iframes, DRM/protected media, or cross-origin embeds. It does not
+  bypass DRM, capture hidden streams, or download video files.
+- Browser SpeechRecognition availability and supported languages vary; it is
+  commonly online rather than offline. Offline recognition/translation needs
+  separately installed models and an app runtime that supports them; no such
+  models are bundled here.
+- Existing subtitle translation requires an endpoint you control or are
+  authorized to use. The endpoint's CORS and request schema must permit this
+  browser call. Hinglish transliteration is not automatically guaranteed.
+- Google Images search opens externally; this add-on does not scrape results.
+  Only use images you own or have permission to use.
 
-PWA INSTALL FIX v1.0.1: Added 192x192 and 512x512 PNG application icons to the web app manifest and service-worker precache. Upload the extracted ZIP contents to the ROYALX GitHub repository root, replacing the existing files, then allow GitHub Pages to redeploy.
+TESTING
+JavaScript syntax checked with Node.js. ZIP integrity checked after packaging.
+This bundle has not been tested inside your deployed ROYALX site or on your
+Android browser yet. Test on a backup branch first and retain your v1.0.0 ZIP.
