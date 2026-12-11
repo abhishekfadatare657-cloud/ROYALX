@@ -39,3 +39,13 @@ ROYALX v1.1.1 repair notes
 - Keeps decorative image settings in a separate local key: royalx_decorative_graphics_v1.
 - Keeps existing ROYALX profile/media/PIN storage keys and IndexedDB image store; no app-data reset or migration is performed.
 - IndexedDB is opened without forcing an older version, to avoid VersionError when an existing profile-image database is newer.
+
+ROYALX v1.1.2 — DECORATIVE PLACEMENT & PERSISTENCE FIX
+- Decorative images are now always attached to the selected section or subsection; fixed-to-screen placement is disabled.
+- The section picker explicitly labels the Home page as Home; Settings remains available in the section list.
+- The placement editor shows a dotted boundary around the image while positioning. This boundary is not part of the saved image.
+- Subsection target IDs are created before saved placements are rendered on startup, so placements can be restored after reopening.
+- Decorative Graphics Studio state is saved in its own IndexedDB database (royalx_graphics_storage_v1), with the existing localStorage key retained as a fallback. No profile, media, PIN, ranking, or other app database is cleared or migrated.
+- Image adjustment controls persist when changed; placement coordinates and target are persisted when Save image placement is pressed.
+- Browser storage is origin-specific. Reopen ROYALX from the same site address/browser profile where the images were saved; changing origin or clearing browser/site data can make browser-local images unavailable.
+- Static validation passed; Android device/browser interaction testing has not been performed in this build environment.
