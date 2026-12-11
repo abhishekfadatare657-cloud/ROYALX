@@ -31,3 +31,6 @@ DEPLOY
 5. Keep the old NEXVAULT site untouched until you have verified ROYALX and imported any compatible backup.
 
 This is a browser PWA, not an Android APK. Static checks are not a substitute for live Android device testing.
+
+
+PWA INSTALL FIX v1.0.1: Added 192x192 and 512x512 PNG application icons to the web app manifest and service-worker precache. Upload the extracted ZIP contents to the ROYALX GitHub repository root, replacing the existing files, then allow GitHub Pages to redeploy.

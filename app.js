@@ -202,7 +202,7 @@ async function loadLatestChanges(){
 }
 if($('#loadLatestChanges'))$('#loadLatestChanges').addEventListener('click',loadLatestChanges);
 
-if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js?v=13.0.2').then(r=>r.update()).catch(()=>{});}readBattery();initLock();initSettings();initCustomization();initSoundStudio();(async()=>{await migrateAndLoadProfileImages();await loadAwardTrophies();if(!awardRecord('royal-queen').winnerId&&data.royalQueenId){awardRecord('royal-queen').winnerId=data.royalQueenId;awardRecord('royal-queen').awardedAt=Date.now()}renderQueenHistory();renderRoyalQueenPage();renderAwardsPage();renderProfiles();renderMedia();updateStats();await restoreSavedVideos();$('#pinPanel').classList.add('hidden');ringTaps=0;$('#batteryMessage').textContent=data.pin?'Tap the battery ring five times to reveal PIN entry.':'Tap the battery ring five times to create your private PIN.';})();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js?v=1.0.1').then(r=>r.update()).catch(()=>{});}readBattery();initLock();initSettings();initCustomization();initSoundStudio();(async()=>{await migrateAndLoadProfileImages();await loadAwardTrophies();if(!awardRecord('royal-queen').winnerId&&data.royalQueenId){awardRecord('royal-queen').winnerId=data.royalQueenId;awardRecord('royal-queen').awardedAt=Date.now()}renderQueenHistory();renderRoyalQueenPage();renderAwardsPage();renderProfiles();renderMedia();updateStats();await restoreSavedVideos();$('#pinPanel').classList.add('hidden');ringTaps=0;$('#batteryMessage').textContent=data.pin?'Tap the battery ring five times to reveal PIN entry.':'Tap the battery ring five times to create your private PIN.';})();
 
 
 

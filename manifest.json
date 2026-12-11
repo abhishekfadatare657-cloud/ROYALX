@@ -1,11 +1,32 @@
 {
-  "name": "ROYALX \u2014 Private Media Vault",
+  "name": "ROYALX — Private Media Vault",
   "short_name": "ROYALX",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#090514",
   "theme_color": "#190d35",
-  "description": "ROYALX: a private, local-first profile and media vault with royal glassmorphism."
+  "description": "ROYALX: a private, local-first profile and media vault with royal glassmorphism.",
+  "id": "./",
+  "icons": [
+    {
+      "src": "./assets/royalx-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/royalx-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/royalx-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
