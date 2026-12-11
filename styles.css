@@ -209,5 +209,25 @@ body{background:radial-gradient(ellipse at 50% -20%,#45216f 0,transparent 52%),r
 
 .royalx-decor-content{position:relative!important;z-index:1!important}.royalx-decor-text{position:relative!important;z-index:2!important}
 
-/* ROYALX 1.1.4 targeted Graphics Studio controls */
-.graphics-minimize-preview{width:100%;margin:8px 0 12px}.graphics-placement-preview.graphics-preview-fullscreen{z-index:9999!important}.royalx-decor-layer{pointer-events:auto!important;cursor:pointer}.royalx-decor-layer img{pointer-events:auto!important;cursor:pointer}
+/* ROYALX 1.2.0 — rebuilt Decorative Graphics Studio interaction layer */
+.graphics-placement-preview{touch-action:pan-y;overscroll-behavior:contain;}
+.graphics-preview-layer{pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;}
+.graphics-preview-layer:active{cursor:grabbing;}
+.graphics-preview-layer img{pointer-events:none;user-select:none;-webkit-user-drag:none;}
+.graphics-edit-outline{position:absolute;inset:-5px;border:1.5px dashed rgba(225,190,255,.95);border-radius:9px;pointer-events:none;box-shadow:0 0 0 1px rgba(135,88,185,.28);}
+.graphics-drag-handle{pointer-events:auto;z-index:3;}
+.graphics-preview-footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:9px 0 16px;}
+.graphics-saved-panel{margin-top:16px;padding-top:14px;border-top:1px solid rgba(190,145,230,.25);}
+.graphics-saved-panel h3{margin:0;color:#ead8ff;}
+.graphics-saved-list{display:grid;gap:8px;margin-top:10px;}
+.graphics-saved-row{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid rgba(190,145,230,.25);border-radius:12px;background:rgba(255,255,255,.035);}
+.graphics-saved-select{display:flex;align-items:center;gap:10px;flex:1;min-width:0;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;}
+.graphics-saved-select img{width:46px;height:46px;object-fit:contain;border-radius:8px;background:#130c20;flex:none;}
+.graphics-saved-select span{overflow-wrap:anywhere;font-size:.9rem;}
+.graphics-placement-preview.graphics-preview-fullscreen{position:fixed!important;inset:10px!important;z-index:10050!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;border-radius:16px!important;background:#10091c!important;touch-action:none!important;}
+body.graphics-preview-open{overflow:hidden!important;}
+.graphics-placement-preview.graphics-preview-fullscreen .graphics-preview-content{min-height:100%;}
+@media(max-width:600px){.graphics-preview-footer{align-items:stretch;flex-direction:column}.graphics-preview-footer .btn{width:100%}.graphics-saved-row .btn{padding:8px 10px}}
+
+.graphics-fullscreen-minimize{display:none;}
+.graphics-placement-preview.graphics-preview-fullscreen .graphics-fullscreen-minimize{display:block;position:absolute;left:12px;bottom:12px;z-index:120;background:rgba(38,20,58,.96);box-shadow:0 4px 24px rgba(0,0,0,.45);}
