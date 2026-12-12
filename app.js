@@ -106,7 +106,7 @@ $('#rankingPeriod')?.addEventListener('change',renderRanking);$('#addRankingPoin
 
 let guessRound=[],guessIndex=0,guessScore=0,guessStreak=0,guessBestStreak=0,guessAnswered=false,guessAdvanceTimer=null;
 function startQueenGuess(){guessRound=shuffle(profileList().filter(p=>p.image));guessIndex=0;guessScore=0;guessStreak=0;guessBestStreak=0;showPage('queen-guess');renderGuess()}
-$('#startQuiz').addEventListener('click',startQueenGuess);$('#backToGames').addEventListener('click',()=>{if(guessAdvanceTimer){clearTimeout(guessAdvanceTimer);guessAdvanceTimer=null}showPage('games')});
+$('#startQuiz').addEventListener('click',startQueenGuess);$('#openBusinessTycoon')?.addEventListener('click',()=>showPage('business-tycoon'));$('#backToGames').addEventListener('click',()=>{if(guessAdvanceTimer){clearTimeout(guessAdvanceTimer);guessAdvanceTimer=null}showPage('games')});
 function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
 function renderGuess(){
  if(guessAdvanceTimer){clearTimeout(guessAdvanceTimer);guessAdvanceTimer=null}
