@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "title": "ROYALX Queen Maker Asset Library",
-  "description": "Local GLB asset collection manager added to Queen Maker."
+  "description": "Additive profile image picker and clipboard paste update; existing app features and data stores retained."
 }
