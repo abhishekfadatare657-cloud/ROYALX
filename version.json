@@ -1,1 +1,5 @@
-{"version":"1.6.0","name":"ROYALX 3D Simulation Studio"}
+{
+  "version": "1.6.2",
+  "title": "ROYALX Queen Maker Asset Library",
+  "description": "Local GLB asset collection manager added to Queen Maker."
+}
