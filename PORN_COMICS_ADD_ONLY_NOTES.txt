@@ -1,0 +1,65 @@
+ROYALX PORN COMICS — ADD-ONLY MODULE HANDOFF
+Build: 1.0.0
+Base: ROYALX_Queen_Maker_Profile_Image_AddOnly_v1.6.3.zip
+
+PRESERVATION BOUNDARY
+- The original ZIP in the user's Library was not overwritten.
+- This output is a separate copy with an isolated Porn Comics page and module.
+- Existing app.js, styles.css, original image/audio assets, profile data keys,
+  Queen Maker, Games, existing pages and existing IndexedDB databases are retained.
+- The new module uses its own IndexedDB database: royalx_porn_comics_v1.
+- Existing ROYALX profile records and images are not reused, migrated, modified,
+  or deleted by this module.
+- The only integration changes are: an extra stylesheet reference, an extra
+  script reference, one new page section, one More-menu entry, service-worker
+  cache/version references and this module's new files.
+
+INCLUDED
+- New ROYALX Porn Comics page under More.
+- Separate default character roster: 31 names. The prior written count said 30,
+  but the three supplied lists contain 16 + 8 (Batman and Wolverine counted
+  separately) + 7 = 31 entries. All named entries are included.
+- Character cards, add/edit/delete, favorite, pin, hide, archive and restore.
+- Choose Image opens a Google Images search for '<character name> xxx hot portrait'.
+  Browser/device pop-up handling applies. Since a web page cannot silently read
+  arbitrary cross-origin Google Images results, users apply a downloaded image
+  using Select downloaded image, or copy an image and use Paste Image.
+- Paste Image via Clipboard API with an in-page paste fallback when permitted.
+- Persistent profile image blobs in the new module's own IndexedDB store.
+- Series creation, editing, favorite/archive/delete.
+- Comic file import into the new module's own IndexedDB store; PDF and image
+  files can be opened. Other archive files can be retained but are not rendered.
+- Reading status, progress record, history timestamps and Read Later status.
+- Independent PIN gate, enable/disable, PIN change, manual lock, lock-on-leave
+  option and timeout preference field.
+- JSON backup export and restore for this module's data and imported files.
+
+KNOWN LIMITATIONS / NOT YET IMPLEMENTED
+- PDF reading uses the browser's native PDF viewer; the custom page controls do
+  not control PDF page navigation. Image files are single-page items. CBZ/CBR
+  archive extraction, multi-page archive reader, page-by-page image sequencing,
+  advanced zoom/fit/reading-direction controls are not implemented.
+- Profile/series/comic drag-and-drop ordering, detailed card themes and cropping
+  controls, full bulk actions, detailed storage quota accounting, independent
+  per-series/per-comic locks, robust auto-lock timer, and comprehensive search/
+  sorting filters are not yet implemented.
+- The auto-lock preference is saved but a background countdown is not yet wired.
+- The PIN gate is a local access gate, not cryptographic encryption of the
+  stored files. Browser storage can be cleared by the device; regular backups
+  are recommended.
+- Google Images results cannot be imported automatically from a separate tab.
+  Download the image and use Select downloaded image, or copy it and use Paste.
+- Browser/device clipboard permissions and pop-up settings may block the related
+  browser actions. This is normal platform behavior.
+
+ROSTER COUNT CORRECTION
+- Indian: 16
+- International: 8 (Batman and Wolverine are separate names)
+- Western: 7
+- Total: 31
+
+TESTING
+- JavaScript syntax and archive integrity are checked during packaging.
+- A complete Android/Samsung Internet runtime test is not available here.
+- No claim is made that every browser-dependent action has been tested on the
+  user's device. Test a backup before importing a large collection.
