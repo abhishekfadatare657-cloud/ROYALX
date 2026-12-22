@@ -55,3 +55,11 @@ This is the complete requested scope. All items are selected for the project. Th
 - Keep the new module isolated and additive.
 - Test import, offline open, progress persistence, app restart, moving, backup, restore, PIN behavior, image selection/paste, and mobile browser behavior.
 - Provide an updated ZIP and disclose any unsupported formats or unverified browser behavior.
+
+
+## v1.8.0 Glass UI additions
+- 3D glassmorphism design is scoped only to the Porn Comics page and its inner subsections.
+- Existing app-wide UI and other sections remain unchanged.
+- Character portrait images render from the module's separate IndexedDB file store.
+- Choose Image opens Google Images using the character name plus `xxx hot portrait`.
+- Paste Image uses Clipboard API image read with an in-page paste fallback.

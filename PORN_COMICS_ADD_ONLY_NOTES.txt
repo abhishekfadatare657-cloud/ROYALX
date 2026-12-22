@@ -63,3 +63,16 @@ TESTING
 - A complete Android/Samsung Internet runtime test is not available here.
 - No claim is made that every browser-dependent action has been tested on the
   user's device. Test a backup before importing a large collection.
+
+
+ROYALX PORN COMICS GLASS UI UPDATE — v1.8.0
+- Added an isolated 3D glassmorphism visual system scoped only to #page-porn-comics.
+- Updated the Porn Comics overview into a glass hero + quick-access dashboard.
+- Restyled the module's tabs, cards, panels, inputs, buttons, statistics and reader surfaces.
+- Profile portrait blobs saved in the module's existing IndexedDB files store are now hydrated into the visible character cards.
+- Choose Image opens Google Images for '<character name> xxx hot portrait'. The browser decides which installed browser handles the external link; a website cannot force Samsung Internet as the handler.
+- Paste Image reads image clipboard items where supported, and offers an in-page paste-event fallback.
+- Added favorite toggling to comic rows and navigation actions for module subsections.
+- Updated the service-worker cache name and module asset cache-busting versions.
+- No existing non-Porn-Comics CSS selectors, app data stores, images, or modules were intentionally changed.
+- Browser clipboard permissions and external browser handoff remain device/browser dependent and must be tested on the user's Samsung device.
