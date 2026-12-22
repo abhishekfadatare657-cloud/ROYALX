@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "title": "ROYALX \u2014 Porn Comics Glass UI Update",
-  "description": "Additive, isolated 3D glass UI refresh and Porn Comics interaction fixes. Existing ROYALX sections and data stores remain unchanged."
+  "version": "1.0.0",
+  "title": "ROYALX — Porn Comics Rebuild",
+  "description": "Fresh isolated Porn Comics module rebuild with repaired controls, local IndexedDB storage, character image tools, series and comic organization, reading, PIN settings, and module backup/restore. Other ROYALX sections are retained."
 }
