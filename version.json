@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "title": "ROYALX — Porn Comics Rebuild",
-  "description": "Fresh isolated Porn Comics module rebuild with repaired controls, local IndexedDB storage, character image tools, series and comic organization, reading, PIN settings, and module backup/restore. Other ROYALX sections are retained."
+  "version": "2.0.0",
+  "name": "ROYALX COMIEX Champagne Gold Elite",
+  "build": "COMIEX-only redesign; two requested sections removed",
+  "date": "2026-12-23"
 }
