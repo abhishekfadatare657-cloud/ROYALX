@@ -1,18 +1,11 @@
 ROYALX COMIEX — Champagne Gold Elite
 
-This build replaces the old Porn Comic section with COMIEX and removes the former Suck It Fuck As It / 3D Simulation Studio section.
+This build includes a COMIEX-only full-screen section. The standalone Scene/Particle 3D controls panel has been removed from the app page; Queen Maker remains intact.
 
-COMIEX is styled by CSS rules scoped only to #page-porn-comics. The rest of the ROYALX stylesheet and UI are not themed by this module.
+COMIEX uses its own IndexedDB database (royalx_porn_comics_v1) and separate file store. The fresh-install seed contains 30 fictional adult-character profile placeholders (16 Indian-inspired, 7 international-inspired, 7 parody-inspired). Existing COMIEX records are retained on update; this build does not delete prior records.
 
-COMIEX uses the existing isolated IndexedDB database name royalx_porn_comics_v1 (state and files stores). The database was intentionally not deleted or renamed, so existing local COMIEX/Porn Comics records and images in that browser profile are not erased by this ZIP. The build does not access or modify ROYALX's other app databases.
+Features available in this build include character search/filter, two-column portrait cards, add/edit/delete profile, per-profile Choose Image (Google Images search), Paste Image (clipboard where supported, with paste fallback), local image import, favourites, pin/hide/archive, full profile view, comic import (PDF/image), comic assignment/editing, comic favourites, reading, series management, COMIEX PIN gate, backup/restore and storage reporting.
 
-Character cards provide Choose Image (opens Google Images with the character name plus "xxx hot portrait"), Paste Image (clipboard image where browser permissions allow, with paste fallback), and Select downloaded image (device file picker). Profile images are stored in the module's own IndexedDB files store. Newly created character profiles receive the same controls and tag.
+Important limitations: the built-in character names are fictional starter profiles, not a verified list of famous comic characters. No copyrighted character artwork or comic covers are bundled. PDF cover thumbnails are not automatically generated; imported image comics can serve as their own cover. Clipboard image reading depends on browser HTTPS/permissions. The PIN gate is not encryption; export backups regularly.
 
-Existing module functionality retained includes character create/edit/delete, favourite/pin/hide/archive, series management, comic import/read/progress, module PIN lock, auto-lock settings, and module-only backup/restore.
-
-Important limitations:
-- The PIN is a local UI access gate, not encryption of stored files.
-- Browser clipboard read requires a secure context and permission; the fallback paste field is provided.
-- Google Images does not automatically transfer a chosen result back to the app. Choose an image, copy it or download it, then use Paste Image or Select downloaded image.
-- Browser/device storage can be cleared by the user or operating system; use the module backup feature regularly.
-- This ZIP does not migrate or erase existing browser IndexedDB data. Keep a separate backup before replacing an installed app build.
+Preservation: no existing ROYALX application data database is migrated, reset or cleared by this module. Existing browser data remains in the browser profile. Keep the original ZIP as a backup before replacing files.

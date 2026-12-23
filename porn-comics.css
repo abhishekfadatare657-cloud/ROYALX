@@ -108,3 +108,20 @@
 #page-porn-comics .pc-lock{border-color:rgba(222,194,143,.5);background:linear-gradient(145deg,rgba(57,47,31,.96),rgba(13,12,10,.98))}
 #page-porn-comics .pc-portrait-tag{display:inline-flex;width:max-content;font-size:10px;letter-spacing:.06em;text-transform:lowercase}
 @media(max-width:560px){#page-porn-comics{padding:8px;border-radius:16px}}
+
+/* COMIEX full-screen layout and Champagne Gold Elite refinements — scoped to COMIEX only */
+#page-porn-comics.pc-fullscreen{width:100%;max-width:none;min-height:calc(100vh - 130px);margin:0;padding:clamp(12px,2.4vw,28px);border-radius:0;box-sizing:border-box;background:radial-gradient(ellipse at 12% 0%,rgba(196,164,105,.14),transparent 42%),linear-gradient(180deg,#11100e,#080807 76%);}
+#page-porn-comics .pc-head{min-height:150px;padding:clamp(18px,4vw,34px);border-radius:20px;}
+#page-porn-comics .pc-tabs{position:sticky;top:6px;z-index:5;padding:10px;border-radius:16px;backdrop-filter:blur(16px);}
+#page-porn-comics .pc-grid.pc-character-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#page-porn-comics .pc-character-grid .pc-card-img{display:grid;width:100%;height:auto;aspect-ratio:4/5;padding:0;border:0;border-radius:0;background:linear-gradient(145deg,#3b3020,#14120e);cursor:pointer;color:#e7d1a2;font:inherit;}
+#page-porn-comics .pc-character-grid .pc-card-img img{width:100%;height:100%;object-fit:cover;}
+#page-porn-comics .pc-character-grid .pc-card-body{padding:10px;}
+#page-porn-comics .pc-profile-hero{display:grid;grid-template-columns:minmax(120px, .85fr) minmax(0,1.15fr);gap:18px;align-items:center;padding:16px;border:1px solid rgba(218,190,135,.3);border-radius:18px;background:linear-gradient(145deg,rgba(55,47,34,.72),rgba(15,14,12,.98));}
+#page-porn-comics .pc-profile-portrait{aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:#282116;display:grid;place-items:center;color:#e2c995;font-size:34px;}
+#page-porn-comics .pc-profile-portrait img{width:100%;height:100%;object-fit:cover;}
+#page-porn-comics .pc-comic-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px;}
+#page-porn-comics .pc-comic-cover{min-width:0;display:grid;gap:7px;padding:9px;border:1px solid rgba(218,190,135,.25);border-radius:13px;background:rgba(255,255,255,.025);}
+#page-porn-comics .pc-cover-art{aspect-ratio:3/4;border:1px solid rgba(218,190,135,.28);border-radius:9px;background:linear-gradient(145deg,#3b3020,#12100d);color:#e2c995;font-size:28px;display:grid;place-items:center;}
+#page-porn-comics .pc-cover-placeholder{color:#d8c49b;font-size:12px;}
+@media(max-width:420px){#page-porn-comics .pc-profile-hero{grid-template-columns:1fr;}#page-porn-comics .pc-profile-portrait{max-height:340px;}}
