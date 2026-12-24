@@ -9,3 +9,6 @@ Features available in this build include character search/filter, two-column por
 Important limitations: the built-in character names are fictional starter profiles, not a verified list of famous comic characters. No copyrighted character artwork or comic covers are bundled. PDF cover thumbnails are not automatically generated; imported image comics can serve as their own cover. Clipboard image reading depends on browser HTTPS/permissions. The PIN gate is not encryption; export backups regularly.
 
 Preservation: no existing ROYALX application data database is migrated, reset or cleared by this module. Existing browser data remains in the browser profile. Keep the original ZIP as a backup before replacing files.
+
+
+COMIEX interaction hotfix (v2.2.0): click handling is delegated at document level in capture phase so dynamically rendered controls continue to respond. Choose Image now always shows the image-import instructions and targets the selected profile. Comic import picker is attached to the document, supports PDF and common image formats, assigns imports to the currently open character/series when applicable, validates formats, reports cancellation/errors, and saves each selected file in COMIEX IndexedDB. Static checks only; still validate on the target Android/Samsung Internet installation.
